@@ -11,11 +11,11 @@ const SITE = {
     { k: "Education", v: "Massachusetts Institute of Technology" },
     { k: "Major", v: "Electrical Engineering with Computing" },
     { k: "Graduation", v: "2030" },
-    { k: "Focus", v: "PCB Design, Power, Embedded Systems, FPGA, Machine Learning" }
+    { k: "Interests", v: "PCB Design, Power, Embedded Systems, FPGA, Machine Learning" }
   ],
   skills: {
     "Design tools": ["KiCad", "LTspice", "Onshape"],
-    "Languages": ["C++", "Python", "Java"],
+    "Languages": ["C/C++", "Python", "Java", "Verilog"],
     "Hardware": ["I2C", "ESP8266", "RP Pico"]
   },
   learning: ["FPGA design (Verilog)", "Machine learning basics"],
